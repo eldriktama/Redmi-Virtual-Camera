@@ -1,6 +1,6 @@
 package id.eldriktama.videocompanion
 
-import android.app.Activity
+import androidx.activity.ComponentActivity
 import android.net.Uri
 import android.os.Bundle
 import android.view.ViewGroup
@@ -21,7 +21,7 @@ import androidx.media3.transformer.Transformer
 import java.io.File
 import java.util.Locale
 
-class MainActivity : Activity() {
+class MainActivity : ComponentActivity() {
     private lateinit var videoView: VideoView
     private lateinit var status: TextView
     private lateinit var startLabel: TextView
